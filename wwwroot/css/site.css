@@ -19,7 +19,7 @@ html {
 
 body {
     margin-bottom: 60px;
-    background: linear-gradient(135deg, #0a0a1e 0%, #0d1137 40%, #0a0a1e 100%);
+    background: linear-gradient(135deg, #000000 0%, #071010 40%, #000000 100%);
     background-size: 400% 400%;
     animation: gradientShift 15s ease infinite;
     color: #e0e0e0;
@@ -50,18 +50,18 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h2 {
-    color: #00f7ff;
-    text-shadow: 0 0 10px rgba(0, 247, 255, 0.3);
+    color: #00c853;
+    text-shadow: 0 0 10px rgba(0, 200, 83, 0.25);
     margin-bottom: 25px;
 }
 
 a:not([class]) {
-    color: #00f7ff;
+    color: #00c853;
     transition: color 0.2s;
 }
 
 a:not([class]):hover {
-    color: #66ffff;
+    color: #66ff99;
 }
 
 /* =====================
@@ -71,7 +71,7 @@ a:not([class]):hover {
 .card {
     background: rgba(10, 15, 40, 0.8) !important;
     backdrop-filter: blur(12px);
-    border: 1px solid rgba(0, 255, 255, 0.15) !important;
+    border: 1px solid rgba(0, 200, 83, 0.15) !important;
     color: #e0e0e0;
     transition: transform 0.3s, box-shadow 0.3s;
     border-radius: 12px;
@@ -80,7 +80,7 @@ a:not([class]):hover {
 
 .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 30px rgba(0, 247, 255, 0.15);
+    box-shadow: 0 8px 30px rgba(0, 200, 83, 0.12);
 }
 
 .card-title {
@@ -144,7 +144,7 @@ a:not([class]):hover {
 }
 
 label, .form-label, .form-group label {
-    color: #00f7ff;
+    color: #00c853;
     font-weight: 500;
     margin-bottom: 6px;
 }
@@ -165,11 +165,11 @@ textarea.form-control {
 }
 
 .alert-success {
-    border-color: #00ff9c;
+    border-color: #00e676;
 }
 
 .alert-success h4 {
-    color: #00ff9c;
+    color: #00e676;
 }
 
 .alert-danger {
@@ -185,7 +185,7 @@ textarea.form-control {
 }
 
 .text-success {
-    color: #00ff9c !important;
+    color: #00e676 !important;
 }
 
 .text-danger {
@@ -217,27 +217,27 @@ hr {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, #00b4d8, #0077b6);
+    background: linear-gradient(135deg, #00c853, #007f3a);
     border: none;
     color: #fff;
 }
 
 .btn-primary:hover {
-    background: linear-gradient(135deg, #00c8f0, #0088d4);
+    background: linear-gradient(135deg, #32d583, #018b3a);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0, 180, 216, 0.35);
+    box-shadow: 0 6px 20px rgba(0, 200, 83, 0.25);
 }
 
 .btn-success {
-    background: linear-gradient(135deg, #00d68f, #00a86b);
+    background: linear-gradient(135deg, #00e676, #00a152);
     border: none;
     color: #fff;
 }
 
 .btn-success:hover {
-    background: linear-gradient(135deg, #00e89a, #00b875);
+    background: linear-gradient(135deg, #3cff8f, #00b36b);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0, 214, 143, 0.35);
+    box-shadow: 0 6px 20px rgba(0, 230, 118, 0.25);
 }
 
 .btn-danger {
@@ -290,15 +290,15 @@ hr {
 }
 
 .btn-outline-light {
-    border: 1px solid #00f7ff;
-    color: #00f7ff;
+    border: 1px solid #00c853;
+    color: #00c853;
     background: transparent;
 }
 
 .btn-outline-light:hover {
-    background: #00f7ff;
+    background: #00c853;
     color: #0a0a1e;
-    box-shadow: 0 0 20px rgba(0, 247, 255, 0.4);
+    box-shadow: 0 0 20px rgba(0, 200, 83, 0.3);
     transform: translateY(-2px);
 }
 
@@ -318,22 +318,22 @@ hr {
    ===================== */
 
 .navbar-robo {
-    background: rgba(8, 12, 35, 0.85);
-    backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(0, 255, 255, 0.15);
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 200, 83, 0.12);
     padding: 12px 0;
 }
 
 .brand {
     font-weight: 700;
-    color: #00f7ff;
-    text-shadow: 0 0 5px rgba(0, 247, 255, 0.5), 0 0 15px rgba(0, 247, 255, 0.3);
+    color: #00c853;
+    text-shadow: 0 0 5px rgba(0, 200, 83, 0.4), 0 0 12px rgba(0, 200, 83, 0.25);
     animation: glow-pulse 3s ease-in-out infinite;
 }
 
 @keyframes glow-pulse {
-    0%, 100% { text-shadow: 0 0 5px rgba(0, 247, 255, 0.5), 0 0 15px rgba(0, 247, 255, 0.2); }
-    50% { text-shadow: 0 0 10px rgba(0, 247, 255, 0.7), 0 0 25px rgba(0, 247, 255, 0.4), 0 0 40px rgba(0, 247, 255, 0.15); }
+    0%, 100% { text-shadow: 0 0 5px rgba(0, 200, 83, 0.4), 0 0 12px rgba(0, 200, 83, 0.25); }
+    50% { text-shadow: 0 0 10px rgba(0, 200, 83, 0.6), 0 0 22px rgba(0, 200, 83, 0.35), 0 0 36px rgba(0, 200, 83, 0.12); }
 }
 
 .nav-robo {
@@ -344,12 +344,12 @@ hr {
 }
 
 .nav-robo:hover {
-    color: #00f7ff !important;
-    text-shadow: 0 0 10px rgba(0, 247, 255, 0.5);
+    color: #00c853 !important;
+    text-shadow: 0 0 10px rgba(0, 200, 83, 0.45);
 }
 
 .welcome-user {
-    color: #00ff9c !important;
+    color: #00e676 !important;
     font-weight: 600;
 }
 
@@ -412,7 +412,7 @@ hr {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: linear-gradient( rgba(8, 8, 25, 0.85), rgba(8, 8, 25, 0.85) ), url('/images/robots-bg.jpg');
+    background: linear-gradient( rgba(8, 8, 25, 0.85), rgba(8, 8, 25, 0.85) ), url('/images/hero-pc-1.svg');
     background-size: cover;
     background-position: center;
     color: white;
@@ -463,7 +463,7 @@ hr {
 .hero-ai-text {
     margin-top: 10px;
     font-size: 1.25rem;
-    color: #00f7ff;
+    color: #00c853;
     font-weight: 500;
     min-height: 30px;
 }
@@ -484,7 +484,7 @@ hr {
     content: "";
     display: block;
     height: 2px;
-    background: linear-gradient(90deg, transparent, #00f7ff, transparent);
+    background: linear-gradient(90deg, transparent, #00c853, transparent);
     margin-bottom: 40px;
     opacity: 0.6;
 }
@@ -492,8 +492,8 @@ hr {
 .footer-brand {
     font-size: 32px;
     font-weight: 700;
-    color: #00f7ff;
-    text-shadow: 0 0 10px rgba(0, 247, 255, 0.5);
+    color: #00c853;
+    text-shadow: 0 0 10px rgba(0, 200, 83, 0.45);
 }
 
 .footer-text {

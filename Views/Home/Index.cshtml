@@ -1,21 +1,19 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "PCIndex - Home";
 }
 
 <section class="hero">
 
-    <video autoplay muted loop class="hero-video">
-        <source src="/videos/robot-battle.mp4" type="video/mp4">
-    </video>
+    <!-- Hero background uses carousel images below; removed old robot video to avoid 404 -->
 
     <div class="hero-content">
 
         <h1 class="hero-title">
-            Bem-vindo à <span class="brand">RoboForge</span>
+            Bem-vindo à <span class="brand">PCIndex</span>
         </h1>
 
         <p class="hero-subtitle">
-            O futuro da robótica começa aqui
+            Peças, periféricos e performance — tudo para seu PC
         </p>
 
         <p class="hero-ai-text">
@@ -47,18 +45,18 @@
         hoverinfo: "label+percent+value",
         marker: {
             colors: [
-                "#00f7ff",
-                "#007bff",
-                "#00ff9c",
-                "#ff3b3b",
-                "#b86bff"
+                "#00c853",
+                "#66ff99",
+                "#00e676",
+                "#9be7a3",
+                "#64dd17"
             ]
         }
     }];
 
     const layout = {
         title: {
-            text: "Vendas globais de robôs RoboForge",
+            text: "Vendas e tendências - PCIndex",
             font: {
                 size: 24,
                 color: "#ffffff"
@@ -89,29 +87,29 @@
     <div class="carousel-inner">
 
         <div class="carousel-item active">
-            <img src="https://forbes.com.br/wp-content/uploads/2021/09/ForbesTech_robo-humanoide_Andriy-Onufriyenko_Getty-Images-900x600.png" class="d-block w-100">
+            <img src="/images/hero-pc-1.svg" class="d-block w-100" alt="PCIndex destaque">
 
             <div class="carousel-caption">
-                <h2>Robôs Inteligentes</h2>
-                <p>Tecnologia que transforma o futuro</p>
+                <h2>PCIndex</h2>
+                <p>Peças e periféricos com o melhor custo-benefício</p>
             </div>
         </div>
 
         <div class="carousel-item">
-            <img src="https://www.correiobraziliense.com.br/cbradar/wp-content/uploads/2025/03/robos_1742321492248-1140x570.jpg" class="d-block w-100">
+            <img src="/images/hero-pc-2.svg" class="d-block w-100" alt="Ofertas placas de vídeo">
 
             <div class="carousel-caption">
-                <h2>Automação Avançada</h2>
-                <p>Soluções robóticas para o mundo moderno</p>
+                <h2>Ofertas em Placas de Vídeo</h2>
+                <p>Desempenho para jogos e criação</p>
             </div>
         </div>
 
         <div class="carousel-item">
-            <img src="https://diariodocomercio.com.br/mix/wp-content/uploads/2025/11/image-99-1140x570.png" class="d-block w-100">
+            <img src="/images/hero-pc-3.svg" class="d-block w-100" alt="Montagens personalizadas">
 
             <div class="carousel-caption">
-                <h2>RoboForge</h2>
-                <p>Construindo o futuro da robótica</p>
+                <h2>Montagens Personalizadas</h2>
+                <p>Monte o PC ideal para sua necessidade</p>
             </div>
         </div>
 

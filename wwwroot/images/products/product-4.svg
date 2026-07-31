@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#081010" />
+  <g transform="translate(110,110)">
+    <rect x="0" y="0" width="980" height="580" rx="14" fill="#06120f" stroke="#00c853" stroke-width="6" />
+    <rect x="120" y="120" width="740" height="260" rx="12" fill="#01220e" />
+    <text x="490" y="460" text-anchor="middle" fill="#e8ffef" font-size="34" font-family="Segoe UI">Fonte 750W Modular</text>
+  </g>
+</svg>

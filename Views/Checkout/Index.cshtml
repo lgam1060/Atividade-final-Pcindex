@@ -1,7 +1,7 @@
 ﻿@model IEnumerable<Esse_deu_certo_MVC_Exemplo.Models.ItemCarrinho>
 
 @{
-    ViewData["Title"] = "Finalizar Compra";
+    ViewData["Title"] = "Finalizar Compra - PCIndex";
 }
 
 <div class="container mt-4">
@@ -39,7 +39,7 @@
                 </table>
             </div>
 
-            <h4 class="text-end" style="color: #00ff9c;">💰 Total: <strong>R$ @ViewBag.Total.ToString("F2")</strong></h4>
+            <h4 class="text-end text-success">💰 Total: <strong>R$ @ViewBag.Total.ToString("F2")</strong></h4>
 
             <div class="payment-section">
                 <h4>Escolha a forma de pagamento</h4>
@@ -48,8 +48,8 @@
                     <div class="form-check">
                         <input type="radio" id="credito" name="metodoPagamento" value="Cartão de Crédito" checked>
                         <label class="form-check-label" for="credito">
-                            <i class="fa-brands fa-cc-visa" style="color:#1a1f71;"></i>
-                            <i class="fa-brands fa-cc-mastercard" style="color:#eb001b;"></i>
+                            <i class="fa-brands fa-cc-visa" style="color:#00c853;"></i>
+                            <i class="fa-brands fa-cc-mastercard" style="color:#00c853;"></i>
                             Cartão de Crédito
                         </label>
                     </div>
@@ -57,18 +57,18 @@
                     <div class="form-check">
                         <input type="radio" id="pix" name="metodoPagamento" value="Pix">
                         <label class="form-check-label" for="pix">
-                            <i class="fa-solid fa-qrcode" style="color:#00b894;"></i> Pix
+                            <i class="fa-solid fa-qrcode" style="color:#00c853;"></i> Pix
                         </label>
                     </div>
 
                     <div class="form-check">
                         <input type="radio" id="boleto" name="metodoPagamento" value="Boleto Bancário">
                         <label class="form-check-label" for="boleto">
-                            <i class="fa-solid fa-barcode" style="color:#6c757d;"></i> Boleto Bancário
+                            <i class="fa-solid fa-barcode" style="color:#adb5bd;"></i> Boleto Bancário
                         </label>
                     </div>
 
-                    <button type="submit" class="btn btn-success btn-lg w-100 mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg w-100 mt-4">
                         ✅ Confirmar Compra
                     </button>
                 </form>

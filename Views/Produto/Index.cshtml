@@ -2,11 +2,11 @@
 @model IEnumerable<Esse_deu_certo_MVC_Exemplo.Models.Produto>
 
 @{
-    ViewData["Title"] = "Catálogo de Produtos";
+    ViewData["Title"] = "Catálogo de Produtos - PCIndex";
 }
 
 <div class="container mt-4">
-    <h2 class="section-title text-center">🛍️ Catálogo de Produtos</h2>
+    <h2 class="section-title text-center">🖥️ Catálogo PCIndex</h2>
 
     <div class="search-section">
         <form method="get" class="row g-3">
@@ -43,18 +43,21 @@
         {
             @foreach (var p in Model)
             {
-                <div class="col-md-3 mb-4">
+                    <div class="col-md-3 mb-4">
                     <div class="card h-100 product-card">
-                        <img src="@p.ImagemUrl" class="card-img-top" alt="@p.Nome" style="height: 200px; object-fit: cover;">
+                        @{ 
+                            var imgSrc = string.IsNullOrWhiteSpace(p.ImagemUrl) ? $"/images/products/product-{(p.Id % 4) + 1}.svg" : p.ImagemUrl;
+                        }
+                        <img src="@imgSrc" class="card-img-top" alt="@p.Nome" style="height: 200px; object-fit: cover; background:#000;">
                         <div class="card-body d-flex flex-column">
                             <h5 class="card-title">@p.Nome</h5>
-                            <p style="color: rgba(255,255,255,0.5); font-size: 0.9rem;">@p.Categoria?.Nome</p>
-                            <p class="fw-bold" style="color: #00ff9c;">R$ @p.Preco.ToString("F2")</p>
+                            <p class="text-muted" style="font-size: 0.9rem;">@p.Categoria?.Nome</p>
+                            <p class="fw-bold text-success">R$ @p.Preco.ToString("F2")</p>
                             <p class="text-truncate" style="color: #b0b0b0;">@p.Descricao</p>
                             <a asp-controller="Carrinho"
                                asp-action="Adicionar"
                                asp-route-produtoId="@p.Id"
-                               class="btn btn-warning mt-auto">
+                               class="btn btn-primary mt-auto">
                                 🛒 Adicionar ao carrinho
                             </a>
                         </div>
