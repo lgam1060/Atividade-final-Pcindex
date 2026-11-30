@@ -6,6 +6,6 @@
     </linearGradient>
   </defs>
   <rect width="100%" height="100%" fill="url(#g)" />
-  <text x="50%" y="45%" text-anchor="middle" fill="#00c853" font-size="54" font-family="Segoe UI, Arial">PCIndex</text>
+  <text x="50%" y="45%" text-anchor="middle" fill="#00c853" font-size="54" font-family="Segoe UI, Arial">PC Index</text>
   <text x="50%" y="65%" text-anchor="middle" fill="#bfeccf" font-size="22">Sua loja de hardware e desempenho</text>
 </svg>

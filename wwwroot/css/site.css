@@ -317,7 +317,7 @@ hr {
    NAVBAR
    ===================== */
 
-.navbar-robo {
+.navbar-pc {
     background: rgba(0, 0, 0, 0.75);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(0, 200, 83, 0.12);
@@ -336,14 +336,14 @@ hr {
     50% { text-shadow: 0 0 10px rgba(0, 200, 83, 0.6), 0 0 22px rgba(0, 200, 83, 0.35), 0 0 36px rgba(0, 200, 83, 0.12); }
 }
 
-.nav-robo {
+.nav-pc {
     color: rgba(255, 255, 255, 0.85) !important;
     margin-right: 10px;
     transition: color 0.3s, text-shadow 0.3s;
     font-weight: 500;
 }
 
-.nav-robo:hover {
+.nav-pc:hover {
     color: #00c853 !important;
     text-shadow: 0 0 10px rgba(0, 200, 83, 0.45);
 }
@@ -472,7 +472,7 @@ hr {
    FOOTER
    ===================== */
 
-.footer-robo {
+.footer-pc {
     background: linear-gradient(180deg, #0b0f2a, #050816);
     padding: 60px 0 30px;
     text-align: center;
@@ -480,7 +480,7 @@ hr {
     border-top: 1px solid rgba(0, 255, 255, 0.15);
 }
 
-.footer-robo::before {
+.footer-pc::before {
     content: "";
     display: block;
     height: 2px;
@@ -1053,7 +1053,7 @@ hr {
    ===================== */
 
 .box-shadow[b-igk864xn0v] {
-    background: linear-gradient( rgba(10,10,30,0.9), rgba(10,10,30,0.9) ), url('/images/robots-bg.jpg');
+    background: linear-gradient( rgba(10,10,30,0.9), rgba(10,10,30,0.9) ), url('/images/hero-pc-1.svg');
     background-size: cover;
     background-position: center;
 }

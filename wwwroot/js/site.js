@@ -1,8 +1,8 @@
 ﻿new Typed("#typed", {
     strings: [
-        "Robôs de combate",
-        "Automação inteligente",
-        "Tecnologia do futuro",
+        "PCs gamer sob medida",
+        "Hardware para jogos e criação",
+        "Peças para o seu próximo setup",
     ],
     typeSpeed: 50,
     backSpeed: 30,
