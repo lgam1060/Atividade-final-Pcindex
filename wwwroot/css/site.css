@@ -407,12 +407,14 @@ hr {
 
 .hero {
     position: relative;
+    width: 100vw;
     height: 85vh;
+    margin-left: calc(50% - 50vw);
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: linear-gradient( rgba(8, 8, 25, 0.85), rgba(8, 8, 25, 0.85) ), url('/images/hero-pc-1.svg');
+    background: linear-gradient( rgba(8, 8, 25, 0.85), rgba(8, 8, 25, 0.85) ), url('/images/seturp.jpg');
     background-size: cover;
     background-position: center;
     color: white;
